@@ -9,6 +9,6 @@ public class RarityGlowFabric implements ClientModInitializer {
     public void onInitializeClient() {
         RarityGlow.LOGGER.info("Hello RarityGlow (Fabric)!");
         RarityGlow.init();
-        LevelRenderEvents.AFTER_TRANSLUCENT_FEATURES.register(new FabricBeamRenderer());
+        LevelRenderEvents.COLLECT_SUBMITS.register(new FabricBeamRenderer());
     }
 }
